@@ -1,3 +1,3 @@
 Мой первый проект на C# с использованием Avalonia
 bpbster
-bobster
+Изменение в ветке feature/readme-update
